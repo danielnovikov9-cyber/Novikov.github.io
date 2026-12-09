@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Vanessa &amp; Bruno — O filme do vosso casamento</title>
+<meta property="og:title" content="Vanessa &amp; Bruno — O filme do vosso casamento">
+<meta property="og:description" content="20 de setembro de 2026 · Centro de Eventos Porto da Luz">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f6f2;      /* porcelain */
+  --paper-2:#efede6;
+  --ink:#1f2a3a;        /* deep ink navy */
+  --soft:#5d6878;
+  --dusty:#7d97ad;      /* dusty blue */
+  --gold:#bfa37a;       /* champagne hairlines */
+  --line:rgba(31,42,58,.14);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--paper);color:var(--ink);font-family:'Cormorant Garamond',serif;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative;}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:50;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");opacity:.06;mix-blend-mode:multiply;}
+:focus-visible{outline:2px solid var(--dusty);outline-offset:4px;}
+.label{font-family:'Jost',sans-serif;font-weight:400;font-size:.66rem;letter-spacing:.38em;text-transform:uppercase;color:var(--soft);}
+
+/* Hero: an invitation card */
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4rem 1.5rem 5rem;position:relative;
+  background:
+    radial-gradient(ellipse 45% 38% at 50% 34%,rgba(125,151,173,.22) 0%,transparent 70%),
+    radial-gradient(ellipse 35% 30% at 18% 85%,rgba(191,163,122,.12) 0%,transparent 70%),
+    radial-gradient(ellipse 35% 30% at 85% 78%,rgba(125,151,173,.14) 0%,transparent 70%);}
+.hero::after{content:'';position:absolute;inset:clamp(12px,2.4vw,28px);border:1px solid rgba(191,163,122,.55);pointer-events:none;}
+.seal{width:clamp(150px,22vw,210px);height:auto;margin-bottom:2.2rem;overflow:visible;}
+.seal-line{fill:none;stroke:var(--gold);stroke-width:1;}
+.seal-line.thin{stroke-width:.6;opacity:.8;}
+.seal-ring{font-family:'Jost',sans-serif;font-size:11.5px;letter-spacing:.32em;fill:var(--soft);}
+.seal-init{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:58px;fill:var(--ink);}
+.seal-amp{font-family:'Pinyon Script',cursive;font-size:62px;fill:var(--dusty);}
+.seal-spin{transform-origin:120px 120px;animation:spin 90s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.hero .label{margin-bottom:1.4rem;}
+.names{font-weight:300;font-size:clamp(3.2rem,10vw,8.4rem);line-height:.95;letter-spacing:.01em;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:0 .22em;}
+.amp{font-family:'Pinyon Script',cursive;font-weight:400;font-size:1em;color:var(--dusty);line-height:1;}
+.when{margin-top:1.6rem;font-style:italic;font-weight:300;font-size:clamp(1.2rem,2vw,1.5rem);color:var(--soft);}
+.where{margin-top:.4rem;}
+.cta{margin-top:2.8rem;display:inline-flex;align-items:center;gap:.7rem;font-family:'Jost',sans-serif;font-size:.68rem;letter-spacing:.34em;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:.95rem 1.8rem;border:1px solid var(--ink);transition:background .3s,color .3s;}
+.cta:hover{background:var(--ink);color:var(--paper);}
+.cta svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:1.4;}
+
+.orn{display:flex;align-items:center;justify-content:center;gap:.9rem;margin:0 auto;}
+.orn span{width:min(120px,22vw);height:1px;background:var(--gold);opacity:.7;}
+.orn i{width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg);}
+
+/* Film: mounted like a framed photograph */
+.film{padding:5rem 1.5rem 4.5rem;max-width:1180px;margin:0 auto;text-align:center;}
+.film .label{margin-bottom:.8rem;}
+.film h2{font-weight:300;font-style:italic;font-size:clamp(2rem,4vw,3rem);margin-bottom:2.4rem;}
+.mount{background:#fff;padding:clamp(10px,1.8vw,22px);box-shadow:0 1px 0 var(--line),0 30px 70px -30px rgba(31,42,58,.35);}
+.screen{position:relative;aspect-ratio:16/9;background:#11161f;}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.tip{margin-top:1.4rem;font-style:italic;font-size:1.1rem;color:var(--soft);}
+
+/* Letter */
+.letter{max-width:760px;margin:0 auto;padding:4.5rem 1.5rem 5rem;text-align:center;}
+.letter .orn{margin-bottom:2.6rem;}
+.letter .note{font-size:clamp(1.3rem,2.3vw,1.7rem);line-height:1.6;}
+.letter .note p+p{margin-top:1em;}
+.letter .note em{color:var(--dusty);}
+.sign{margin-top:2rem;font-family:'Pinyon Script',cursive;font-size:clamp(2.2rem,4vw,2.8rem);color:var(--ink);}
+.sign small{display:block;font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:var(--soft);margin-bottom:.5rem;}
+
+.stills{max-width:1180px;margin:0 auto;padding:0 1.5rem 5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.2vw,14px);}
+.stills figure{background:#fff;padding:8px;box-shadow:0 20px 40px -24px rgba(31,42,58,.35);}
+.stills img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;}
+
+/* Details */
+.details{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.details-in{max-width:1060px;margin:0 auto;padding:3.6rem 1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:2.4rem;text-align:center;}
+.details h3{font-weight:400;font-style:italic;font-size:1.6rem;margin:.7rem 0 .5rem;}
+.details p{font-family:'Jost',sans-serif;font-weight:300;font-size:.9rem;line-height:1.75;color:var(--soft);max-width:26ch;margin:0 auto;}
+
+footer{padding:3.2rem 1.5rem 3.6rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1rem;}
+.nv{width:24px;height:24px;fill:var(--ink);opacity:.75;}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1.6rem;font-family:'Jost',sans-serif;font-size:.8rem;}
+.links a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:1px;}
+.links a:hover{color:var(--dusty);}
+
+/* Gentle entrance */
+.rise{opacity:0;transform:translateY(12px);animation:rise 1.2s cubic-bezier(.2,.7,.2,1) forwards;}
+.d1{animation-delay:.15s;}.d2{animation-delay:.35s;}.d3{animation-delay:.6s;}.d4{animation-delay:.85s;}
+@keyframes rise{to{opacity:1;transform:none;}}
+@media (prefers-reduced-motion:reduce){.rise{animation:none;opacity:1;transform:none;}.seal-spin{animation:none;}html{scroll-behavior:auto;}}
+
+@media (max-width:760px){
+  .names{flex-direction:column;align-items:center;font-size:17vw;line-height:.92;}
+  .amp{font-size:.85em;margin:-.05em 0 .02em;}
+  .details-in{grid-template-columns:1fr;gap:2.2rem;}
+  .stills{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="rise"><svg class="seal" viewBox="0 0 240 240" role="img" aria-label="Monograma V e B">
+  <defs><path id="ring" d="M120,120 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/></defs>
+  <circle cx="120" cy="120" r="114" class="seal-line"/>
+  <circle cx="120" cy="120" r="74" class="seal-line thin"/>
+  <g class="seal-spin"><text class="seal-ring"><textPath href="#ring" textLength="574" lengthAdjust="spacing">VANESSA & BRUNO · 20 · 09 · 2026 · </textPath></text></g>
+  <text x="84" y="138" class="seal-init" text-anchor="middle">V</text>
+  <text x="120" y="142" class="seal-amp" text-anchor="middle">&amp;</text>
+  <text x="156" y="138" class="seal-init" text-anchor="middle">B</text>
+</svg></div>
+  <p class="label rise d1">O filme do vosso casamento</p>
+  <h1 class="names rise d2"><span>Vanessa</span><span class="amp">&amp;</span><span>Bruno</span></h1>
+  <p class="when rise d3">20 de setembro de 2026</p>
+  <p class="label where rise d3">Centro de Eventos Porto da Luz</p>
+  <a class="cta rise d4" href="#filme">Ver o filme
+    <svg viewBox="0 0 12 12"><path d="M6 1v10M1.5 6.5 6 11l4.5-4.5"/></svg></a>
+</header>
+
+<main>
+  <section class="film" id="filme">
+    <p class="label">20 · 09 · 2026</p>
+    <h2>O vosso filme</h2>
+    <div class="mount"><div class="screen">
+      <iframe src="https://www.youtube-nocookie.com/embed/rcEKSsVHeJI?rel=0&modestbranding=1&playsinline=1" title="O filme do casamento de Vanessa e Bruno"
+        allow="autoplay; fullscreen; picture-in-picture; encrypted-media"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div></div>
+    <p class="tip">Vejam em ecrã inteiro, com o som alto.</p>
+  </section>
+
+  <section class="letter" aria-label="Uma nota">
+    <div class="orn" aria-hidden="true"><span></span><i></i><span></span></div>
+    <div class="note">
+      <p>Vanessa e Bruno,</p>
+      <p>obrigado por me deixarem fazer parte de um dia tão vosso. Foi um privilégio estar por perto e guardar os olhares, as palavras e os momentos que passam depressa demais.</p>
+      <p>Aqui fica o vosso filme, para o verem já, antes de a pen chegar. Vejam com o som alto e, se puderem, <em>juntos</em>.</p>
+    </div>
+    <p class="sign"><small>Com carinho,</small>Daniel</p>
+  </section>
+
+  
+
+  <section class="details" aria-label="Informações">
+    <div class="details-in">
+      <div><div class="orn" aria-hidden="true"><span></span><i></i><span></span></div><h3>Para rever</h3><p>O filme fica neste link, para o verem as vezes que quiserem.</p></div>
+      <div><div class="orn" aria-hidden="true"><span></span><i></i><span></span></div><h3>A pen</h3><p>O ficheiro original, na qualidade máxima, segue na pen para guardarem.</p></div>
+      <div><div class="orn" aria-hidden="true"><span></span><i></i><span></span></div><h3>Partilhar</h3><p>Podem enviar este link à família e aos amigos.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <svg class="nv" viewBox="0 0 298.72 300" aria-hidden="true"><polygon points="0.61,148.65 32.93,116.47 32.93,181.12"/><polygon points="149.78,0 120.47,29.26 221.95,198.83 221.95,72.3"/><polygon points="76.15,224.12 149.93,298.15 200.49,247.74 76.15,39.97"/><polygon points="265.15,115.82 297.47,148.3 265.15,180.45"/></svg>
+  <p class="label">Filmado por Daniel Novikov</p>
+  <p class="links"><a href="mailto:novikovmedia2024@gmail.com">novikovmedia2024@gmail.com</a><a href="https://www.instagram.com/novikov.media_/" target="_blank" rel="noopener">@novikov.media_</a></p>
+</footer>
+
+</body>
+</html>
